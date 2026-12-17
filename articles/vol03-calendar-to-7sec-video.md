@@ -107,3 +107,12 @@ published: true
 - Comfy Registry:https://registry.comfy.org/publishers/kama0630
 
 Vol. 03はKama Pro Studio 2K Artbookシリーズの第3巻です。ぜひ上の展示ギャラリーもご覧ください。感想やワークフローへの質問など、コメントもお待ちしています。
+
+---
+
+**【追記】関連リンク**
+- 公式ギャラリー: https://kama0630-cmyk.github.io/
+- Vol. 03 展示室（13枚・個別 JPG / PDF）: https://kama0630-cmyk.github.io/vol03.html
+- English edition (DEV.to): https://dev.to/kama0630cmyk/from-a-13-image-calendar-to-a-7-second-video-designing-a-fantasy-artbook-set-that-moves-2ihj
+- X・Instagram・Pinterest 公式アカウント: `@kamaprostudio`
+
