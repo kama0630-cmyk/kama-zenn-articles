@@ -2,8 +2,8 @@
 title: "石の道具からAIへ。今、私たちは何を作るべきか"
 emoji: "🪨"
 type: "idea"
-topics: ["ai", "ai"]
-published: true
+topics: ["ai", "creative"]
+published: false
 ---
 
 最初の道具は、たぶん石だった。次に棒。地面から拾い上げた何かが、手を長く、強く、壊れにくくした。それ以来の道具は、すべて同じ仕事の変奏だ。車輪は脚を伸ばし、印刷機は記憶を伸ばし、カメラは目を伸ばした。
