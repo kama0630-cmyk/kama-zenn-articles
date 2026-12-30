@@ -92,6 +92,8 @@ published: true
 
 私たちのテストでは、4ステップは10ステップの約4倍の速さでした。顔と服を参照した4シードの比較では、顔の似具合も4ステップのほうが安定していました。正解はないので、両方撮って選んでください。最終編集権は監督にあります。
 
+![9B 10ステップ、9B 4ステップ、4B 4ステップ](https://raw.githubusercontent.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio/main/assets/guide/v2_steps.png)
+
 ネガティブプロンプトは、4ステップでは効きません。10ステップでも普段は空のままにして、本当に必要なときだけ使ってください。
 
 ### メイクさんを呼ぶ
@@ -103,6 +105,8 @@ published: true
 **メイクさんは `1. Fast Preview` には出勤しません。**
 
 気に入ったカットを先に選び、3番のモードで仕上げてください。
+
+![仕上げの強さ比較：Original、Light、Normal、Strong](https://raw.githubusercontent.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio/main/assets/guide/v2_refine.png)
 
 数値で直接調整したい場合は、各ディテイラーの `denoise` を変更します。強さの表示は `Custom` に変わり、入力した値はそのまま保たれます。
 
@@ -122,6 +126,8 @@ published: true
 `All` は四方すべてを広げます。25%を選ぶと、幅と高さがそれぞれ1.5倍になります。最初は一方向に25%だけ広げてみてください。セットの工事は少しずつ進めるのが安全です。
 
 元の画像は、縁だけが新しい領域となじむように混ざり、内側はそのまま保たれます。単色の背景で新しい領域の色が少し違って見えるときは、シードを変えて作り直してみてください。
+
+![Outpaintの前後比較：Right +50%とAll +25%](https://raw.githubusercontent.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio/main/assets/guide/v2_outpaint.png)
 
 9Bは追加ファイルが不要です。4Bでは、[falのOutpaint LoRA](https://huggingface.co/fal/flux-2-klein-4B-outpaint-lora)（Apache-2.0）を `ComfyUI/models/loras/` に入れる必要があります。ダウンロードするファイルは `LyNiaZ53Tudg0J6sT8Xbx_pytorch_lora_weights_comfy_converted.safetensors` です。
 
