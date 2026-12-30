@@ -160,7 +160,7 @@ published: true
 
 ### ワークフローのインストール
 
-1. ComfyUI-Managerで `FLUX.2 Klein Pro Studio` を検索してインストールします。コマンドの場合は `comfy node install flux2-pro-studio` です。
+1. ComfyUI-Managerで `FLUX.2 Klein Pro Studio` を検索してインストールするか、[Comfy Registry](https://registry.comfy.org/nodes/flux2-pro-studio) から導入します（コマンド：`comfy node install flux2-pro-studio`）。
 2. [`FLUX2_Pro_Studio_v2.0.json`](https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio/blob/main/workflows/FLUX2_Pro_Studio_v2.0.json) をComfyUIの画面にドラッグ＆ドロップします。
 3. `Install Missing Custom Nodes` で足りないノードをインストールし、ComfyUIを再起動します。
 
@@ -220,4 +220,4 @@ NGのない現場はありません。
 
 カット！ お疲れさまでした。
 
-**[ワークフローを入手](https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio)** · [ギャラリー](https://kama0630-cmyk.github.io/) · [X](https://x.com/kamaprostudio)
+**[ワークフローを入手 (GitHub)](https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio)** · [Civitai](https://civitai.com/models/3079410) · [Comfy Registry](https://registry.comfy.org/nodes/flux2-pro-studio) · [ギャラリー](https://kama0630-cmyk.github.io/) · [X](https://x.com/kamaprostudio)
